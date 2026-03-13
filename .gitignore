@@ -1,0 +1,45 @@
+# Build output
+bin/
+obj/
+out/
+artifacts/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE settings
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+
+# Test and coverage output
+TestResults/
+coverage/
+coverage-report/
+*.coverage
+*.coveragexml
+
+# Logs
+*.log
+logs/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Package manager caches
+packages/
+*.nupkg
+*.snupkg
+
+# Environment files
+.env
+.env.*
+
+# Tooling
+BenchmarkDotNet.Artifacts/
